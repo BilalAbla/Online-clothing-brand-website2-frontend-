@@ -1,0 +1,107 @@
+.product-card {
+  width: 240px;
+  background: #f9c3d4;
+  border-radius: 20px;
+  padding: 18px;
+  text-align: center;
+  font-family: "Didot", "Playfair Display", serif;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.12);
+}
+
+/* IMAGE */
+.product-image-wrapper {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.product-image-wrapper img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  transition: transform 0.4s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.03);
+}
+
+/* TEXT */
+.product-info {
+  padding: 0 6px;
+}
+
+.product-name {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  color: #3b1f2b;
+  margin-bottom: 6px;
+}
+
+.product-price {
+  font-size: 15px;
+  color: #b84f73;
+  margin-bottom: 4px;
+}
+
+.product-color {
+  font-size: 13px;
+  color: #6d4a57;
+  font-style: italic;
+}
+
+/* ACTION BUTTONS */
+.product-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.product-actions button {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.edit-btn {
+  background: #ffffff;
+  color: #b84f73;
+  border: 1px solid #b84f73;
+}
+
+.edit-btn:hover {
+  background: #fbe3ec;
+}
+
+.delete-btn {
+  background: #b84f73;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #a34364;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .product-card {
+    width: 100%;
+  }
+
+  .product-actions {
+    flex-direction: column;
+  }
+}

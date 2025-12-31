@@ -1,0 +1,70 @@
+.shop-section {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fff7f9;
+}
+
+.filter-buttons {
+  text-align: center;
+  margin: 0 0 30px 0; 
+}
+
+.filter-buttons button {
+    font-family: "Didot", "Playfair Display", serif;
+  padding: 10px 20px;
+  margin: 5px;
+  background-color: #f8b7cd;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.filter-buttons button:hover {
+  background-color: #f79aba;
+}
+
+/* ADD ITEM BUTTON */
+.add-item-container {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.add-item-btn {
+    font-family: "Didot", "Playfair Display", serif;
+  padding: 10px 24px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: none;
+  background-color: #b84f73;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.add-item-btn:hover {
+  background-color: #a34364;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 0 20px 40px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .filter-buttons button {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .add-item-btn {
+    padding: 8px 20px;
+    font-size: 15px;
+  }
+}

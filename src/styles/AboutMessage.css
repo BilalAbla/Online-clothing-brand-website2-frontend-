@@ -1,0 +1,50 @@
+.about-message {
+  background: rgb(248, 183, 205); /* pink like header */
+  padding: 48px;
+  max-width: 560px;
+
+  text-align: center;
+  font-family: "Didot", serif;
+
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.about-message h2 {
+  font-size: 42px;
+  color: white; /* better contrast on pink background */
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.about-message p {
+  font-size: 26px;
+  line-height: 1.7;
+  color: white;
+}
+
+.about-message strong {
+  color: #fff; /* keep strong text white */
+}
+
+/* subtle entrance animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .about-message {
+    padding: 32px;
+  }
+
+  .about-message h2 {
+    font-size: 32px;
+  }
+}
